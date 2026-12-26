@@ -1,17 +1,18 @@
-# RASA Holistic | E-Commerce Website Redesign
+# RASA Holistic | E-Commerce Development Capstone
 
 ## Overview
 
-Completed in January 2024 as part of my Computer Science 40S coursework at Pembina Trails Early College (PTEC).
+Completed in January 2024 as my Computer Science 40S capstone project at Pembina Trails Early College (PTEC).
 
-For this project, I was tasked with redesigning an existing local business website. I chose RASA Holistic, an Ayurvedic wellness business in Winnipeg, and rebuilt its website with a focus on layout, navigation and e-commerce functionality.
+The project involved selecting a local Winnipeg business and redesigning its existing website. I chose RASA Holistic, an Ayurvedic wellness business, and rebuilt its website with a focus on layout, navigation and interactive e-commerce functionality.
 
 ## Features
 
 - Five interconnected web pages
 - Interactive catalogue of eight products
-- Shopping cart with product addition and removal
-- Automatic price calculations and cart counter
+- JavaScript-based shopping cart
+- Product addition and removal
+- Dynamic price calculations and cart counter
 - Contact form interface and embedded Google Maps
 
 ## Technologies
@@ -33,4 +34,4 @@ Download the repository and open `index.html` in your browser.
 
 **Developed by Diana Gaiazova | January 2024**
 
-*This is an independent academic project, not an official or operational RASA Holistic website.*
+*Independent academic capstone project. Not an official or operational RASA Holistic website.*
