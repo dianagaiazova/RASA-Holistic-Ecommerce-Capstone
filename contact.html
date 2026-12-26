@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/css.css" />
+    <!--linking icons-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+    <!--name of the page on teh top of the webpage-->
+    <title>RASA Holistic</title>
+    <!--styles so the wep page id different from others with the main color being the brownish and not white plus the opposite for the footer-->
+    <style>
+      *{
+        background-color: rgb(117, 105, 105);
+        color:white;
+      }
+      .footer{
+        background-color: white;
+      }
+      .footer ul {
+        background-color: white;
+      }
+      .footer ul li a {
+        color: rgb(117, 105, 105);
+        background-color: white;
+      }
+      .footer ul li {
+        background-color: white;
+      }
+      .footer .social {
+        color: rgb(117, 105, 105);
+        background-color: white;
+      }
+      .footer .social a {
+        border: 1px solid rgb(117, 105, 105);
+      }
+      .footer .copyright {
+        background-color: white;
+      }
+      .header *{
+        background-color: white;
+        color: rgb(117, 105, 105);
+      }
+      .cart{
+        background-color: rgb(117, 105, 105);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <!--nav bar elements-->
+      <section class="header">
+        <section>
+        <img
+          src="images/newRASAlogo.png"
+          alt="RASA Holistic logo"
+          height="100"
+          class="logo" />
+        <nav>
+          <section class="icons">
+            <i class="fa fa-search" aria-hidden="true"></i>
+            <i class="fa fa-user" aria-hidden="true"></i>
+          </section>
+          <div class="nav-links">
+            <ul>
+              <li><a href="index.html">HOME</a></li>
+              <li><a href="aboutRasa.html">ABOUT RASA</a></li>
+              <li><a href="aboutAyurveda.html">ABOUT AYURVEDA</a></li>
+              <li><a href="shop.html">SHOP</a></li>
+              <li><a href="contact.html">CONTACT US</a></li>
+            </ul>
+          </div>
+          <div class="cart">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <p id="count">0</p>
+          </div>
+        </nav>
+      </section>
+    </header>
+    <hr>
+    <main>
+      <!--contact section-->
+      <div class="contactUs">
+        <div class="title">
+          <h2>Contact Us <br> We <span style="color:rgb(184, 66, 184);">LOVE</span> hearing from you!</h2>
+      <p>
+        Whether you have questions, want to rave about how our apothecary products have changed your life, or would like to register for an upcoming offering, please reach out here!
+      </p>
+        </div>
+        <!-- the box on the left with the contact form-->
+        <div class="boxContact">
+          <div class="contact form">
+            <h3><legend>Send a Message</legend></h3>
+            <form>
+              <div class="formBox">
+                <div class="row50">
+                  <div class="inputBox">
+                    <label for="fname"><span>First Name</span></label>
+                    <input
+                      type= "text"
+                      id="lname"
+                      name="lastname"
+                      placeholder="John"
+                      required/>
+                  </div>
+                  <div class="inputBox">
+                    <label for="lname"><span>Last Name</span></label>
+                    <input
+                      type="text"
+                      id="lname"
+                      name="lastname"
+                      placeholder="John"
+                      required/>
+                  </div>
+                </div>
+                <div class="row50">
+                  <div class="inputBox">
+                    <label for="email"><span>Email</span></label>
+                    <input
+                      type= "email"
+                      id="email"
+                      name="email"
+                      placeholder="example@mail.com"
+                      required/>
+                  </div>
+                  <div class="inputBox">
+                    <label for="phone"><span>Phone Number</span></label>
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      placeholder="123-456-7890"
+                      required/>
+                  </div>
+                </div>
+              </div>
+              <div class="row100">
+                <div class="inputBox">
+                  <label for="subject"><span>Message</span></label>
+                  <textarea placeholder="Write You message here..." id="subject"
+                  name="subject"></textarea>
+                </div>
+              </div>
+              <div class="row100">
+                <div class="inputBox">
+                  <input type="submit" value="Send">
+                </div>
+              </div>
+            </form>
+          </div>
+          <!--contact info -->
+          <div class="contact info">
+            <h3>Contact Info</h3>
+            <div class="infoBox">
+              <div>
+                <span><i class="fa-solid fa-house"></i></span>
+                <p>224 Spence St, Winnipeg, MB R3C 1Y4</p>
+              </div>
+              <div>
+                <span><i class="fa-solid fa-envelope"></i></span>
+                <p>rasaholistic@gmail.com</p>
+              </div>
+              <div>
+                <span><i class="fa-solid fa-phone"></i></span>
+                <p>+ 1 (204) 998-4598</p>
+              </div>
+              <div>
+                <span><i class="fa-solid fa-map-pin"></i></span>
+                <p>
+                Organic Planet, Winnipeg, MB, 204-772-8771 <br />
+                Preserve by flora & farmer, MB, (204) 221-1383<br />
+                eat@floraandfarmer.com<br />
+                Via Natural Medicine, Winnipeg MB, 2046155225 <br />
+                Naturally Amped, Saskatoon, SK <br />
+                The Mountain General, Kelwood, MB, (204) 967-2600
+              </p>
+              </div>
+            </div>
+            <!--the location with a google maps link-->
+            <div class="contact map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d10282.451721057005!2d-97.1545643!3d49.8872951!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52ea766bd4103111%3A0xdf788eec775fb42b!2sRasa%20Holistic!5e0!3m2!1sen!2sca!4v1706440910618!5m2!1sen!2sca"style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!--footer with the social media links-->
+    <footer>
+      <section class="footer">
+        <!--essentially those links would be to the Naawi-Oodena's social media pages-->
+        <div class="social">
+          <a href="https://twitter.com/?lang=en" target="_blank"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="https://www.facebook.com/RasaHolistic/" target="_blank"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="https://www.instagram.com/" target="_blank"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+        </div>
+        <ul class="list">
+          <li>
+            <a href="index.html">Home</a>
+          </li>
+          <li>
+            <a href="">Services</a>
+          </li>
+          <li>
+            <a href="aboutRASA.html">About</a>
+          </li>
+          <li>
+            <a href="">Terms</a>
+          </li>
+          <li>
+            <a href="">Privacy Policies</a>
+          </li>
+        </ul>
+        <!--copyright-->
+        <p class="copyright">Diana Gaiazova &copy; 2024 RASA Holistic</p>
+      </section>
+    </footer>
+  </body>
+</html>
